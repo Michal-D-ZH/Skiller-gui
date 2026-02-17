@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3584e4"/>
+      <stop offset="100%" stop-color="#1c71d8"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <!-- Rounded square background -->
+  <rect x="4" y="4" width="120" height="120" rx="28" ry="28" fill="url(#bg)" filter="url(#shadow)"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" ry="28" fill="url(#shine)"/>
+  <!-- Lightning bolt / skill symbol -->
+  <path d="M 70 22 L 48 62 L 62 62 L 54 106 L 84 58 L 68 58 Z"
+        fill="#fff" fill-opacity="0.95" stroke="none"/>
+  <!-- Small dots representing connected agents -->
+  <circle cx="30" cy="40" r="5" fill="#fff" fill-opacity="0.5"/>
+  <circle cx="98" cy="40" r="5" fill="#fff" fill-opacity="0.5"/>
+  <circle cx="30" cy="88" r="5" fill="#fff" fill-opacity="0.5"/>
+  <circle cx="98" cy="88" r="5" fill="#fff" fill-opacity="0.5"/>
+  <!-- Connection lines from dots to center bolt -->
+  <line x1="35" y1="42" x2="50" y2="56" stroke="#fff" stroke-opacity="0.25" stroke-width="1.5"/>
+  <line x1="93" y1="42" x2="78" y2="56" stroke="#fff" stroke-opacity="0.25" stroke-width="1.5"/>
+  <line x1="35" y1="86" x2="52" y2="72" stroke="#fff" stroke-opacity="0.25" stroke-width="1.5"/>
+  <line x1="93" y1="86" x2="76" y2="72" stroke="#fff" stroke-opacity="0.25" stroke-width="1.5"/>
+</svg>

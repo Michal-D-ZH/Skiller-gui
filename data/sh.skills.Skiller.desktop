@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Skiller
+Comment=AI agent skills manager for the skills.sh ecosystem
+Exec=skiller-gui
+Icon=sh.skills.Skiller
+Terminal=false
+Categories=Development;
+Keywords=skills;agents;ai;
