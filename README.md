@@ -17,7 +17,7 @@
 
 ---
 
-Skiller GUI is a GTK4/libadwaita frontend for [skiller](https://github.com/michal/skiller), the terminal skills manager. It calls the Node.js `skiller` CLI in `--json` mode as a subprocess and presents the results in a native GNOME interface.
+Skiller GUI is a GTK4/libadwaita frontend for [skiller](https://github.com/jirka8/skiller), the terminal skills manager. It calls the Node.js `skiller` CLI in `--json` mode as a subprocess and presents the results in a native GNOME interface.
 
 ## Features
 
@@ -80,7 +80,7 @@ sudo pacman -S python-gobject gtk4 libadwaita
 ### Quick install (user-local)
 
 ```bash
-git clone https://github.com/michal/skiller-gui.git
+git clone https://github.com/Michal-D-ZH/skiller-gui.git
 cd skiller-gui
 ./install.sh
 ```
